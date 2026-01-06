@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+  <test name="Test">
+    <classes>
+      <class name="Modules.Home"/>
+      <class name="Modules.BaseClass"/>
+      <class name="Modules.Cart"/>
+      <class name="Modules.Checkout"/>
+      <class name="Modules.Home"/>
+      <class name="Modules.ProductCategories"/>
+      <class name="Modules.SocialMediaLinks"/>
+      <class name="Modules.Specials"/>
+      <class name ="Register.Home"/>
+      <class name="Register.BlankFields"/>
+      <class name="Register.ExistingEmail"/>
+      <class name="Register.ExistingLoginName"/>
+      <class name="Register.InvalidEmail"/>
+      <class name="Register.NewRegistration"/>
+      <class name="Register.PasswordMismatch"/>
+      <class name="Register.ShortPassword"/>
+      <class name ="Login.Home"/>
+      <class name="Login.BlankFields"/>
+      <class name="Login.ForgotLoginName"/>
+      <class name="Login.ForgotPassword"/>
+      <class name="Login.InvalidLoginName"/>
+      <class name="Login.InvalidPassword"/>
+	  <class name="Login.ValidLogin"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
